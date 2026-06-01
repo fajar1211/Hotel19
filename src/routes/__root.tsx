@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Villa Intan Heights — Loft Industrial Mewah di Singkawang" },
+      { name: "description", content: "Villa mewah bergaya industrial loft di Singkawang dengan desain bata ekspos, besi hitam, dan sentuhan kayu hangat. Artistik, maskulin, dan penuh karakter." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Villa Intan Heights — Loft Industrial Mewah di Singkawang" },
+      { property: "og:description", content: "Villa mewah bergaya industrial loft di Singkawang dengan desain bata ekspos, besi hitam, dan sentuhan kayu hangat. Artistik, maskulin, dan penuh karakter." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Villa Intan Heights — Loft Industrial Mewah di Singkawang" },
+      { name: "twitter:description", content: "Villa mewah bergaya industrial loft di Singkawang dengan desain bata ekspos, besi hitam, dan sentuhan kayu hangat. Artistik, maskulin, dan penuh karakter." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8076c311-8b33-4969-b821-16cb6d69f56c/id-preview-d9645a2a--695cf2c4-ada3-476b-99f2-bdb67d399fb6.lovable.app-1780257868864.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8076c311-8b33-4969-b821-16cb6d69f56c/id-preview-d9645a2a--695cf2c4-ada3-476b-99f2-bdb67d399fb6.lovable.app-1780257868864.png" },
     ],
     links: [
       {
